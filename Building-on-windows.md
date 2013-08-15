@@ -1,0 +1,2 @@
+1. run make_win_build.bat from within src folder (build will be in src/dist).
+2. Convert LaunchOpenMEE.bat to exe with Bat To Exe Converter (v1.6 e.g. www.f2ko.de) and get set icon from images directory (meta.ico)
