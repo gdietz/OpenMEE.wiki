@@ -47,6 +47,8 @@ On Ubuntu `sudo apt-get install r-base-core python-rpy2 python-qt4`
 # Windows #
 1. Python: On Windows, we recommend installing the binary distribution of Python 2.7, which can be retrieved [here](http://www.python.org/getit/windows/).
 
+1.5. It's also helpful to add Python the system PATH, i.e. add C:\Python27
+
 2. Also install pywin32 from http://sourceforge.net/projects/pywin32/. There is a link to it from the python.org site above.
 
 3. Get R from http://cran.us.r-project.org/. We are using the 64bit version.
