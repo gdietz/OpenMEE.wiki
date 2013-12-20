@@ -87,6 +87,7 @@ You should get 4.
 The aim here is to install dependencies sufficient to build and install the openmetar package
 
 If you'd rather install dependencies manually, openmetar depends on the following packages:
+* ggplot2
 * metafor
 * lme4
 * igraph
@@ -95,7 +96,7 @@ If you'd rather install dependencies manually, openmetar depends on the followin
 
 Instead of using the install script you can do this from within a sudo-ed R:
 
-    > install.packages(c("metafor","lme4","MCMCpack","igraph"))
+    > install.packages(c("metafor","lme4","MCMCpack","igraph","ggplot2"))
 
 Note: The hsroc package used should be the one found in the OpenMetaAnalyst/R directory, not the one from CRAN. The version in OpenMetaAnalyst/R has been modified.
 
