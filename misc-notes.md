@@ -1,0 +1,1 @@
+OpenMEE depends on Qt4 since it uses the QDesktopServices class, if we upgrade to Qt 5, these instances will have to be changed to use QStandardLocation instead
