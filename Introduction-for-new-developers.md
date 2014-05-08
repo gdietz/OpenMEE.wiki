@@ -13,12 +13,11 @@ If we follow this convention, the results_window knows how to parse out the vari
 
 Next, you have to connect this routine to the GUI. Before we get started with that, I should mention another convention we follow. All calls to R from python are handled from the python_to_R.py module through rpy2 and shouldn't be done from elsewhere. Once you write and have tested the new routine in R, you should write a function for calling it in python_to_R. I like to structure new functions as follows:
 
-`def my_analysis_function(included_studies, other parameters, ...):
-    # package dataset as R data frame
-    ....
+    def my_analysis_function(included_studies, other parameters, ...):
+        # package dataset as R data frame
+        ....
 
-    r_str = "my_new_analysis_function_in_R(data={my_data}, first_arg={arg1} .... ).format(my_data=my_r_dataframe.r_repr(), arg1=first_argument_string, ....)
-    # run the analysis in R and get the result
-    result = exR.execute_in_R(r_str)
-    return(result)
-`
+        r_str = "my_new_analysis_function_in_R(data={my_data}, first_arg={arg1} .... ).format(my_data=my_r_dataframe.r_repr(), arg1=first_argument_string, ....)
+        # run the analysis in R and get the result
+        result = exR.execute_in_R(r_str)
+        return(result)
