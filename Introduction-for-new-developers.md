@@ -38,3 +38,10 @@ Next, you need to write another function which displays a wizard to the user (Im
             self._display_results(results, summary) # pass the results to the results_window for display
 
 Finally, you just need to modify the main_window to add the action for the new method and maybe a toolbaar icon. If during this process, you modified a function in openmetar that OpenMetaAnalyst uses, make sure you didn't break compatibility with that program.
+
+#### Writing the wizard ####
+The convention with the wizards is that each page holds its own data choices. Then, one-line getter methods are written in the wizard class that get the data from the individual pages. This way, we can often re-use most of the wizard pages we already have when implementing a new feature. eg:
+
+    # data location page
+    def get_data_location(self):
+        return self.data_location_page.get_data_locations()
