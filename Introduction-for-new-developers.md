@@ -2,4 +2,4 @@ OpenMEE is written in python/Qt. The program can be seen to be based on the main
 
 The spreadsheet is where the user interacts with the underlying data model. The spreadsheet is a QTableView that uses an instance of an EETableModel. The EETableModel is a QAbstractTableModel. The EETableModel contains an instance of an EEDataSet which contains all the data. The EETableModel serves as an intermediary between the GUI and the underlying dataset. The EEDataset is made up of 'studies' and 'variables' roughly corresponding to rows and columns of the spreadsheet. Each study has some value for each variable. Both studies and variables have labels. A variable can be of one of three types: categorical, continuous, and counts, corresponding to python str, float, and int types.
 
-#Writing a new analysis routine#
+### Writing a new analysis routine ###
