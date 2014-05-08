@@ -20,4 +20,5 @@ Next, you have to connect this routine to the GUI. Before we get started with th
     r_str = "my_new_analysis_function_in_R(data={my_data}, first_arg={arg1} .... ).format(my_data=my_r_dataframe.r_repr(), arg1=first_argument_string, ....)
     # run the analysis in R and get the result
     result = exR.execute_in_R(r_str)
-    return(result)`
+    return(result)
+`
