@@ -20,4 +20,21 @@ Next, you have to connect this routine to the GUI. Before we get started with th
         r_str = "my_new_analysis_function_in_R(data={my_data}, first_arg={arg1} .... ).format(my_data=my_r_dataframe.r_repr(), arg1=first_argument_string, ....)
         # run the analysis in R and get the result
         result = exR.execute_in_R(r_str)
-        return(result)
+        parsed_results = parse_out_results(result) # turn results in to a nice python dict
+        return(parsed_results)
+
+Next, you need to write another function which displays a wizard to the user (Implemented with QWizard) that gets the parameters needed to run the function from the user and then calls the function you just wrote in python_to_R. This function should be in analyses.py:
+
+    def run_my_analysis(self):
+        wizard = my_analysis_wizard()
+        if wizard.exec_():
+            studies = wizard.get_included_studies()
+            param1 = wizard.get_param1()
+            param2 = wizard.get_param2()
+            .....
+            summary = wizard.get_summary()
+            
+            results = python_to_R.my_analysis_function(studies, param1, param2, ...)
+            self._display_results(results, summary) # pass the results to the results_window for display
+
+Finally, you just need to modify the main_window to add the action for the new method and maybe a toolbaar icon. If during this process, you modified a function in openmetar that OpenMetaAnalyst uses, make sure you didn't break compatibility with that program.
