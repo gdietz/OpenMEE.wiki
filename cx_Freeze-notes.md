@@ -4,6 +4,6 @@ https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/
 
 On launch (mac_prelaunch) we have to find all the .so files in the R directory (within the launch directory) via os.walk and then make that a commas-separated list that we can pass to DYLD_FALLBACK_LIBRARY_PATH.
 
-Find \*.so form command lines:
+Find \*.so from command lines:
 
     find . -name "*.so"
