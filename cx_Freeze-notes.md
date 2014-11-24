@@ -7,3 +7,5 @@ On launch (mac_prelaunch) we have to find all the .so files in the R directory (
 Find \*.so from command lines:
 
     find . -name "*.so"
+
+Instead of above, lets just try coping the R start script from /opt/local/bin/R to the application directory and change the references to /opt/local/.... to the application directory or just, do the same sort of things to the path as the R script does...
