@@ -8,4 +8,4 @@ Find \*.so from command lines:
 
     find . -name "*.so"
 
-Instead of above, lets just try coping the R start script from /opt/local/bin/R to the application directory and change the references to /opt/local/.... to the application directory or just, do the same sort of things to the path as the R script does...
+Instead of above, lets just try coping the R start script from /opt/local/bin/R to the application directory and change the references to /opt/local/.... to the application directory or just, do the same sort of things to the path as the R script does... via python environment variable setting, then, just make a stub to call R
