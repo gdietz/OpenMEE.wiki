@@ -96,7 +96,7 @@ If you'd rather install dependencies manually, openmetar depends on the followin
 
 Instead of using the install script you can do this from within a sudo-ed R:
 
-    > install.packages(c("metafor","lme4","MCMCpack","igraph","ggplot2"))
+    > install.packages(c("metafor","lme4","MCMCpack","igraph","ggplot2","ape","mice"))
 
 Note: The hsroc package used should be the one found in the OpenMetaAnalyst/R directory, not the one from CRAN. The version in OpenMetaAnalyst/R has been modified.
 
