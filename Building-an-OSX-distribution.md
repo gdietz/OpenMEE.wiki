@@ -1,7 +1,7 @@
 Easy:
 
 1. Run ./make_mac_build from WITHIN the src folder and that will do everything aside from making the executable have the right icon.
-2. Change app icon to that of the .icns file in the images subdirectory.
+2. Change app icon to that of the .icns file in the images subdirectory. If necessary, you can build the mac icon using the free Graphics Tools obtainable via Xcode->xcode menu->Open developer tools->more developer tools. Then, use the Icon composer.
 
 The app will be in the 'frozen' directory one level up from the source directory.
 
