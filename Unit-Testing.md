@@ -12,5 +12,5 @@ We're using the testthat package for our R unit tests. You may need to install i
 - Start R
 - Enter the following R commands:
    - `library(devtools)`
-   - `setwd(directory where openmeer is i.e. "/Users/idahabreh/git/OpenMEE/R/openmeer")`
+   - `setwd (directory where openmeer is, e.g., "/Users/idahabreh/git/OpenMEE/R/openmeer")`
    - `devtools::test()`
