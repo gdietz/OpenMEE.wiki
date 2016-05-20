@@ -8,7 +8,7 @@ OpenMEE is written in Python & R with PyQt and rpy2. For the former, we are usin
 
 Now install, all the necessary ports. Make sure the version of R is compatible (3.0.X)
 ```
-> port install py27-pyqt4 R py27-pip py27-cx_Freeze py27-six py27-rpy2
+> port install py27-pyqt4 R py27-pip py27-cx_Freeze py27-six py27-rpy2 py27-py2app
 ```
 
 Make sure to set correct python path.... ie
